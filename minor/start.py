@@ -31,13 +31,13 @@ def log(msg: str, color: str = CYAN):
     print(f"{color}{BOLD}[CodeForge]{RESET} {msg}", flush=True)
 
 def find_project_directories():
-    """Locates codeforge-backend and frontend whether run from minor/ or Code_Forge--arun/."""
+    """Locates codeforge-backend and frontend whether run from minor/ or Code_Forge/."""
     script_dir = Path(__file__).resolve().parent
 
     candidates = [
         script_dir,
-        script_dir / "Code_Forge--arun",
-        script_dir.parent / "Code_Forge--arun",
+        script_dir / "Code_Forge",
+        script_dir.parent / "Code_Forge",
     ]
 
     for candidate in candidates:

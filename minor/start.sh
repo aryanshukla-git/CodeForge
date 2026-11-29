@@ -3,8 +3,8 @@
 
 cd "$(dirname "$0")"
 
-if [ -d "Code_Forge--arun" ]; then
-    cd "Code_Forge--arun"
+if [ -d "Code_Forge" ]; then
+    cd "Code_Forge"
 fi
 
 if command -v python3 >/dev/null 2>&1; then

@@ -46,7 +46,7 @@ minor/
 ├── start.bat                 # One-click Windows project launcher
 ├── start.py                  # Cross-platform startup orchestrator
 ├── start.sh                  # Bash / Linux / macOS startup script
-└── Code_Forge--arun/
+└── Code_Forge/
     ├── start.bat
     ├── start.py
     ├── start.sh

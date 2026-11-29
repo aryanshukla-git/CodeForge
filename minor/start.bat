@@ -9,9 +9,9 @@ echo.
 
 cd /d "%~dp0"
 
-:: If inside parent folder and Code_Forge--arun exists, check paths
-if exist "Code_Forge--arun\start.py" (
-    set "PROJECT_ROOT=%~dp0Code_Forge--arun"
+:: If inside parent folder and Code_Forge exists, check paths
+if exist "Code_Forge\start.py" (
+    set "PROJECT_ROOT=%~dp0Code_Forge"
 ) else (
     set "PROJECT_ROOT=%~dp0"
 )
